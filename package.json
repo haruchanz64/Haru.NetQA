@@ -1,0 +1,38 @@
+{
+  "name": "com.haruchanz64.netqa-toolkit",
+  "version": "1.0.0",
+  "displayName": "NetQAToolkit",
+  "description": "Unified Unity 6 multiplayer QA workbench combining static scene/prefab auditing (NGO, Mirror, FishNet, custom [NetAuditTracked] rules NA001-NA009, Hierarchy badges, pre-build guard) with a localhost UDP/TCP network condition simulator, live Painter2D bandwidth/latency inspector, chaos timeline runner, and combined QA report exporter.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "keywords": [
+    "multiplayer",
+    "networking",
+    "qa",
+    "auditor",
+    "static-analysis",
+    "network-simulator",
+    "bandwidth",
+    "profiler",
+    "ngo",
+    "mirror",
+    "fishnet",
+    "editor-tool"
+  ],
+  "author": {
+    "name": "haruchanz64",
+    "url": "https://haruchanz64.github.io"
+  },
+  "samples": [
+    {
+      "displayName": "Audit Demo & Custom Rule",
+      "description": "Zero-dependency sample mock multiplayer components for testing NetQAToolkit static audit rules (NA001-NA009) immediately.",
+      "path": "Samples~/AuditDemo"
+    },
+    {
+      "displayName": "UDP Echo Demo",
+      "description": "Self-contained local UDP echo client/server demo for testing NetQAToolkit latency, jitter, burst loss, and bandwidth throttling without external netcode packages.",
+      "path": "Samples~/UdpEchoDemo"
+    }
+  ]
+}

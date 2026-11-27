@@ -1,0 +1,25 @@
+{
+  "name": "NetQAToolkit.InputSystem",
+  "rootNamespace": "NetQAToolkit.InputSystemBridge",
+  "references": [
+    "NetQAToolkit.Runtime",
+    "Unity.InputSystem"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [
+    "NETQA_INPUT_SYSTEM"
+  ],
+  "versionDefines": [
+    {
+      "name": "com.unity.inputsystem",
+      "expression": "1.0.0",
+      "define": "NETQA_INPUT_SYSTEM"
+    }
+  ],
+  "noEngineReferences": false
+}
