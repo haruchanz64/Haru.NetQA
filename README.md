@@ -8,7 +8,7 @@ Unity multiplayer QA workbench combining Static Scene & Prefab Multiplayer Audit
 - **9 Built-In Static Audit Rules (`NA001`–`NA009`):** Detects orphaned `NetworkBehaviour`s, nested `NetworkObject`/`NetworkIdentity` components, unregistered spawnable prefabs, duplicate/missing `NetworkManager`s, scale-syncing `NetworkTransform`s (with Quick Fix), uninitialized or excessive `NetworkVariable`/`SyncVar` fields, insecure or non-serializable RPC signatures, mutable MPPM static state, and broken `UnityEvent` listeners (with Quick Fix).
 - **Hierarchy Badges & Pre-Build Guard:** `NetAuditHierarchyOverlay` renders `NET` / `INFO` / `WARN` / `ERR` pills in the Unity Hierarchy, and `NetAuditBuildGuard` optionally runs a full-project audit during `IPreprocessBuildWithReport`.
 - **Zero-Dependency Localhost UDP & TCP Impairment Proxy (`Haru.NetQA.Runtime`):** Injects one-way latency, uniform/normal/spiky jitter, uniform or two-state Gilbert-Elliott burst packet loss, packet reordering, duplication, token-bucket bandwidth throttling, MTU warnings, and instant or timed blackout pulses.
-- **Unified 6-Tab UI Toolkit Workbench (`NetQAWorkbenchWindow`):** Open via **Tools > Haru > Networking > NetQA > NetQA Workbench** for Static Audit, Audit Rules, Net Simulator, Live Inspector (pure UI Toolkit `Painter2D` vector sparklines), Chaos Timeline, and QA Export.
+- **Unified 6-Tab UI Toolkit Workbench (`NetQAWorkbenchWindow`):** Open via **Tools > NetQA > NetQA Workbench** for Static Audit, Audit Rules, Net Simulator, Live Inspector (pure UI Toolkit `Painter2D` vector sparklines), Chaos Timeline, and QA Export.
 - **Combined NetQA Report Exporter (`NetQACombinedExporter`):** Bundles the latest Static Audit Report (health score, issues by severity/framework) with the latest Live Simulation telemetry snapshot and Chaos Timeline state into unified Markdown, JSON, or portable `.zip` bundles alongside standalone exports.
 - **Optional New Input System Bridge (`Haru.NetQA.InputSystem`):** Automatically wires `F8` to `NetSimHudOverlay` via `versionDefines` when `com.unity.inputsystem >= 1.0.0` is installed, with zero hard dependencies.
 
@@ -24,8 +24,8 @@ Unity multiplayer QA workbench combining Static Scene & Prefab Multiplayer Audit
 
 ## Menu Items
 
-- **Tools > Haru > Networking > NetQA > NetQA Workbench**
-- **Tools > Haru > Networking > NetQA > Toggle Hierarchy Badges**
+- **Tools > NetQA > NetQA Workbench**
+- **Tools > NetQA > Toggle Hierarchy Badges**
 - **Assets > Create > NetQA > Network Impairment Profile**
 
 ## Included Samples

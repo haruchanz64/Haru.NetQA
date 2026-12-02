@@ -23,7 +23,7 @@ namespace Haru.NetQA.Editor.UI
     /// </summary>
     public sealed class NetQAWorkbenchWindow : EditorWindow
     {
-        private const string WorkbenchMenuPath = "Tools/Haru/Networking/NetQA/NetQA Workbench";
+        private const string WorkbenchMenuPath = "Tools/NetQA/NetQA Workbench";
 
         private int _activeTab;
         private Button[] _tabButtons;

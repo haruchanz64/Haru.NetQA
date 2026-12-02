@@ -347,7 +347,7 @@ namespace Haru.NetQA.Simulation.Core
     /// <summary>
     /// Reusable ScriptableObject asset storing a named network impairment profile.
     /// </summary>
-    [CreateAssetMenu(fileName = "NetQAProfile", menuName = "Haru/NetQA/Network Impairment Profile", order = 100)]
+    [CreateAssetMenu(fileName = "NetQAProfile", menuName = "NetQA/Network Impairment Profile", order = 100)]
     public class NetworkImpairmentProfile : ScriptableObject
     {
         /// <summary>Free-form notes describing the intended test scenario for this asset.</summary>
