@@ -1,10 +1,10 @@
 # NetQAToolkit
 
-Unified Unity 6 multiplayer QA workbench combining **Static Scene & Prefab Multiplayer Auditing** (NGO, Mirror, FishNet, and custom `[NetAuditTracked]` setups) with a **Localhost UDP/TCP Network Condition Simulator**, **Live `Painter2D` Bandwidth & Latency Inspector**, **Chaos Timeline Runner**, and **Combined NetQA Report Exporter**.
+Unity 6 multiplayer QA workbench combining Static Scene & Prefab Multiplayer Auditing (NGO, Mirror, FishNet, and custom `[NetAuditTracked]` setups) with a Localhost UDP/TCP Network Condition Simulator, Live `Painter2D` Bandwidth & Latency Inspector, Chaos Timeline Runner, and Combined NetQA Report Exporter.
 
 ## Features
 
-- **Ultra-lightweight Attributes Assembly (`NetQAToolkit.Attributes`):** Production game scripts only reference `NetQAToolkit.Attributes` for `[NetAuditTracked]`, `[NetAuditIgnore]`, and `NetAuditRole` without pulling the proxy/simulator runtime into release builds.
+- **Attributes Assembly (`NetQAToolkit.Attributes`):** Production game scripts only reference `NetQAToolkit.Attributes` for `[NetAuditTracked]`, `[NetAuditIgnore]`, and `NetAuditRole` without pulling the proxy/simulator runtime into release builds.
 - **9 Built-In Static Audit Rules (`NA001`–`NA009`):** Detects orphaned `NetworkBehaviour`s, nested `NetworkObject`/`NetworkIdentity` components, unregistered spawnable prefabs, duplicate/missing `NetworkManager`s, scale-syncing `NetworkTransform`s (with Quick Fix), uninitialized or excessive `NetworkVariable`/`SyncVar` fields, insecure or non-serializable RPC signatures, mutable MPPM static state, and broken `UnityEvent` listeners (with Quick Fix).
 - **Hierarchy Badges & Pre-Build Guard:** `NetAuditHierarchyOverlay` renders `NET` / `INFO` / `WARN` / `ERR` pills in the Unity Hierarchy, and `NetAuditBuildGuard` optionally runs a full-project audit during `IPreprocessBuildWithReport`.
 - **Zero-Dependency Localhost UDP & TCP Impairment Proxy (`NetQAToolkit.Runtime`):** Injects one-way latency, uniform/normal/spiky jitter, uniform or two-state Gilbert-Elliott burst packet loss, packet reordering, duplication, token-bucket bandwidth throttling, MTU warnings, and instant or timed blackout pulses.
