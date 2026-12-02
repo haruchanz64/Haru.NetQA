@@ -2,7 +2,7 @@
   "name": "com.haruchanz64.netqa-toolkit",
   "version": "1.0.0",
   "displayName": "NetQAToolkit",
-  "description": "Unified Unity 6 multiplayer QA workbench combining static scene/prefab auditing (NGO, Mirror, FishNet, custom [NetAuditTracked] rules NA001-NA009, Hierarchy badges, pre-build guard) with a localhost UDP/TCP network condition simulator, live Painter2D bandwidth/latency inspector, chaos timeline runner, and combined QA report exporter.",
+  "description": "Unified Unity multiplayer QA workbench combining static scene/prefab auditing (NGO, Mirror, FishNet, custom [NetAuditTracked] rules NA001-NA009, Hierarchy badges, pre-build guard) with a localhost UDP/TCP network condition simulator, live Painter2D bandwidth/latency inspector, chaos timeline runner, and combined QA report exporter.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
