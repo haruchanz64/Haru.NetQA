@@ -1,7 +1,7 @@
 using System.Collections.Generic;
-using NetQAToolkit.Editor.Audit.Core;
+using Haru.NetQA.Editor.Audit.Core;
 
-namespace NetQAToolkit.Editor.Audit.Rules
+namespace Haru.NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA004: Detects duplicate NetworkManagers in scanned scenes or networked scenes missing a NetworkManager.

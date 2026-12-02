@@ -1,9 +1,9 @@
-using NetQAToolkit.Simulation.Core;
+using Haru.NetQA.Simulation.Core;
 
-namespace NetQAToolkit.Simulation.Telemetry
+namespace Haru.NetQA.Simulation.Telemetry
 {
     /// <summary>
-    /// Implement to report logical RPC, SyncVar, NetworkVariable, or custom channel traffic into NetQAToolkit.
+    /// Implement to report logical RPC, SyncVar, NetworkVariable, or custom channel traffic into Haru.NetQA.
     /// </summary>
     public interface INetworkTrafficTap
     {
@@ -17,7 +17,7 @@ namespace NetQAToolkit.Simulation.Telemetry
 
     /// <summary>
     /// Implement to integrate a specific netcode stack (NGO, Mirror, FishNet, custom sockets)
-    /// so NetQAToolkit can read or redirect local transport endpoints automatically.
+    /// so Haru.NetQA can read or redirect local transport endpoints automatically.
     /// </summary>
     public interface INetworkTransportAdapter
     {
@@ -25,7 +25,7 @@ namespace NetQAToolkit.Simulation.Telemetry
         string AdapterName { get; }
         /// <summary>Attempts to read the currently configured server host and port from the transport.</summary>
         bool TryGetTargetEndpoint(out string host, out int port);
-        /// <summary>Attempts to point the local client transport to the NetQAToolkit proxy endpoint.</summary>
+        /// <summary>Attempts to point the local client transport to the Haru.NetQA proxy endpoint.</summary>
         bool TryRedirectClientToProxy(string proxyHost, int proxyPort);
     }
 }

@@ -4,10 +4,10 @@ using System.Diagnostics;
 using System.Net;
 using System.Net.Sockets;
 using System.Threading;
-using NetQAToolkit.Simulation.Core;
-using NetQAToolkit.Simulation.Telemetry;
+using Haru.NetQA.Simulation.Core;
+using Haru.NetQA.Simulation.Telemetry;
 
-namespace NetQAToolkit.Simulation.Proxy
+namespace Haru.NetQA.Simulation.Proxy
 {
     /// <summary>
     /// Zero-dependency pure C# localhost UDP proxy that transparently sits between one or more

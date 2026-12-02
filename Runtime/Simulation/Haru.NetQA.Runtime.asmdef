@@ -1,8 +1,8 @@
 {
-  "name": "NetQAToolkit.Runtime",
-  "rootNamespace": "NetQAToolkit.Simulation",
+  "name": "Haru.NetQA.Runtime",
+  "rootNamespace": "Haru.NetQA.Simulation",
   "references": [
-    "NetQAToolkit.Attributes"
+    "Haru.NetQA.Attributes"
   ],
   "includePlatforms": [],
   "excludePlatforms": [],

@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using NetQAToolkit.Attributes;
-using NetQAToolkit.Editor.Audit.Core;
+using Haru.NetQA.Attributes;
+using Haru.NetQA.Editor.Audit.Core;
 
-namespace NetQAToolkit.Editor.Audit.Rules
+namespace Haru.NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA003: Detects networked prefabs that are not registered in any discovered NetworkManager

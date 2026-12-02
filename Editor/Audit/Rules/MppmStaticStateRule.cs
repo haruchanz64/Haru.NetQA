@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
-using NetQAToolkit.Attributes;
-using NetQAToolkit.Editor.Audit.Core;
+using Haru.NetQA.Attributes;
+using Haru.NetQA.Editor.Audit.Core;
 
-namespace NetQAToolkit.Editor.Audit.Rules
+namespace Haru.NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA008: Flags non-readonly mutable static fields on NetworkBehaviour types, which leak state

@@ -1,8 +1,8 @@
 {
-  "name": "com.haruchanz64.netqa-toolkit",
+  "name": "com.haruchanz64.netqa",
   "version": "1.0.0",
-  "displayName": "NetQAToolkit",
-  "description": "Unified Unity multiplayer QA workbench combining static scene/prefab auditing (NGO, Mirror, FishNet, custom [NetAuditTracked] rules NA001-NA009, Hierarchy badges, pre-build guard) with a localhost UDP/TCP network condition simulator, live Painter2D bandwidth/latency inspector, chaos timeline runner, and combined QA report exporter.",
+  "displayName": "Haru NetQA",
+  "description": "Unity multiplayer QA suite combining static scene/prefab auditing (NGO, Mirror, FishNet) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, and chaos timeline.",
   "unity": "6000.0",
   "license": "MIT",
   "keywords": [
@@ -25,13 +25,13 @@
   },
   "samples": [
     {
-      "displayName": "Audit Demo & Custom Rule",
-      "description": "Zero-dependency sample mock multiplayer components for testing NetQAToolkit static audit rules (NA001-NA009) immediately.",
+      "displayName": "Haru NetQA",
+      "description": "Unity multiplayer QA suite combining static scene/prefab auditing (NGO, Mirror, FishNet) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, and chaos timeline.",
       "path": "Samples~/AuditDemo"
     },
     {
-      "displayName": "UDP Echo Demo",
-      "description": "Self-contained local UDP echo client/server demo for testing NetQAToolkit latency, jitter, burst loss, and bandwidth throttling without external netcode packages.",
+      "displayName": "Haru NetQA",
+      "description": "Unity multiplayer QA suite combining static scene/prefab auditing (NGO, Mirror, FishNet) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, and chaos timeline.",
       "path": "Samples~/UdpEchoDemo"
     }
   ]

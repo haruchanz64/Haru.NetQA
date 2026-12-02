@@ -1,13 +1,8 @@
 {
-  "name": "NetQAToolkit.Editor",
-  "rootNamespace": "NetQAToolkit.Editor",
-  "references": [
-    "NetQAToolkit.Attributes",
-    "NetQAToolkit.Runtime"
-  ],
-  "includePlatforms": [
-    "Editor"
-  ],
+  "name": "Haru.NetQA.Attributes",
+  "rootNamespace": "Haru.NetQA.Attributes",
+  "references": [],
+  "includePlatforms": [],
   "excludePlatforms": [],
   "allowUnsafeCode": false,
   "overrideReferences": false,

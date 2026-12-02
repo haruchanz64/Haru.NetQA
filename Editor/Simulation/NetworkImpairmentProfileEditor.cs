@@ -1,9 +1,9 @@
-using NetQAToolkit.Editor.UI;
-using NetQAToolkit.Simulation.Core;
+using Haru.NetQA.Editor.UI;
+using Haru.NetQA.Simulation.Core;
 using UnityEditor;
 using UnityEngine;
 
-namespace NetQAToolkit.Editor.Simulation
+namespace Haru.NetQA.Editor.Simulation
 {
     /// <summary>
     /// Custom Inspector for <see cref="NetworkImpairmentProfile"/> showing computed effective packet loss

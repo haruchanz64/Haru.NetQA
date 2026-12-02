@@ -1,6 +1,6 @@
 using System;
 
-namespace NetQAToolkit.Attributes
+namespace Haru.NetQA.Attributes
 {
     /// <summary>
     /// Classifies the multiplayer responsibility of a Unity <see cref="UnityEngine.Component"/> during static audits.
@@ -24,7 +24,7 @@ namespace NetQAToolkit.Attributes
     }
 
     /// <summary>
-    /// Suppresses a specific NetQAToolkit static audit rule (e.g. "NA002" or "*") on a class, method, or field
+    /// Suppresses a specific Haru.NetQA static audit rule (e.g. "NA002" or "*") on a class, method, or field
     /// when a flagged multiplayer pattern is intentional.
     /// </summary>
     [AttributeUsage(AttributeTargets.Class | AttributeTargets.Method | AttributeTargets.Field, AllowMultiple = true, Inherited = true)]
@@ -53,7 +53,7 @@ namespace NetQAToolkit.Attributes
     }
 
     /// <summary>
-    /// Marks custom or lightweight networking components so NetQAToolkit classifies and audits them
+    /// Marks custom or lightweight networking components so Haru.NetQA classifies and audits them
     /// even when not using NGO, Mirror, or FishNet.
     /// </summary>
     [AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = true)]

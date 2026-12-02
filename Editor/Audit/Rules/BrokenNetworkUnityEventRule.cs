@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using NetQAToolkit.Editor.Audit.Core;
+using Haru.NetQA.Editor.Audit.Core;
 using UnityEditor;
 using UnityEngine;
 
-namespace NetQAToolkit.Editor.Audit.Rules
+namespace Haru.NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA009: Scans serialized UnityEvent fields on networked components for broken/missing persistent

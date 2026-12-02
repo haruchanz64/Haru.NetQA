@@ -1,6 +1,6 @@
 using System;
 
-namespace NetQAToolkit.Simulation.Core
+namespace Haru.NetQA.Simulation.Core
 {
     /// <summary>
     /// Two-state Gilbert-Elliott Markov chain modeling realistic Wi-Fi and mobile burst packet loss.

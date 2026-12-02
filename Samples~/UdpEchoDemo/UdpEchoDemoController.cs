@@ -3,14 +3,14 @@ using System.Diagnostics;
 using System.Net;
 using System.Net.Sockets;
 using System.Threading;
-using NetQAToolkit.Simulation.Components;
+using Haru.NetQA.Simulation.Components;
 using UnityEngine;
 using Debug = UnityEngine.Debug;
 
-namespace NetQAToolkit.Samples
+namespace Haru.NetQA.Samples
 {
     /// <summary>
-    /// Self-contained local UDP echo server and client for demonstrating NetQAToolkit
+    /// Self-contained local UDP echo server and client for demonstrating Haru.NetQA
     /// latency, jitter, burst packet loss, and bandwidth caps without any third-party netcode SDK.
     /// </summary>
     public sealed class UdpEchoDemoController : MonoBehaviour

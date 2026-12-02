@@ -1,12 +1,12 @@
 using System;
 using System.IO;
-using NetQAToolkit.Simulation.Core;
-using NetQAToolkit.Simulation.Export;
-using NetQAToolkit.Simulation.Proxy;
-using NetQAToolkit.Simulation.Telemetry;
+using Haru.NetQA.Simulation.Core;
+using Haru.NetQA.Simulation.Export;
+using Haru.NetQA.Simulation.Proxy;
+using Haru.NetQA.Simulation.Telemetry;
 using UnityEngine;
 
-namespace NetQAToolkit.Simulation.Components
+namespace Haru.NetQA.Simulation.Components
 {
     /// <summary>
     /// Transport protocol used by the localhost impairment proxy.
@@ -20,7 +20,7 @@ namespace NetQAToolkit.Simulation.Components
     }
 
     /// <summary>
-    /// Runtime manager for running a local NetQAToolkit impairment proxy, chaos timeline,
+    /// Runtime manager for running a local Haru.NetQA impairment proxy, chaos timeline,
     /// and live telemetry collector inside Unity Play Mode or standalone QA builds.
     /// </summary>
     [DisallowMultipleComponent]
@@ -212,14 +212,14 @@ namespace NetQAToolkit.Simulation.Components
             if (protocol == ProxyProtocol.Udp)
             {
                 _udpProxy = new UdpImpairmentProxy(Telemetry);
-                _udpProxy.OnError += msg => Debug.LogWarning($"[NetQAToolkit] {msg}");
+                _udpProxy.OnError += msg => Debug.LogWarning($"[Haru.NetQA] {msg}");
                 _udpProxy.UpdateSettings(settings);
                 _udpProxy.Start(listenPort, targetHost, targetPort);
             }
             else
             {
                 _tcpProxy = new TcpImpairmentProxy(Telemetry);
-                _tcpProxy.OnError += msg => Debug.LogWarning($"[NetQAToolkit] {msg}");
+                _tcpProxy.OnError += msg => Debug.LogWarning($"[Haru.NetQA] {msg}");
                 _tcpProxy.UpdateSettings(settings);
                 _tcpProxy.Start(listenPort, targetHost, targetPort);
             }
@@ -308,7 +308,7 @@ namespace NetQAToolkit.Simulation.Components
             if (logBudgetWarnings)
             {
                 Debug.LogWarning(
-                    $"[NetQAToolkit] Bandwidth budget exceeded ({bandwidthBudgetKBps:F1} KB/s): " +
+                    $"[Haru.NetQA] Bandwidth budget exceeded ({bandwidthBudgetKBps:F1} KB/s): " +
                     $"Out={sample.outboundKBps:F2} KB/s, In={sample.inboundKBps:F2} KB/s");
             }
         }

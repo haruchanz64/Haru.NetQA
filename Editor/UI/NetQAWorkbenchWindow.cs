@@ -1,20 +1,20 @@
 using System;
 using System.Collections.Generic;
 using System.IO;
-using NetQAToolkit.Editor.Audit;
-using NetQAToolkit.Editor.Audit.Core;
-using NetQAToolkit.Editor.Export;
-using NetQAToolkit.Simulation.Components;
-using NetQAToolkit.Simulation.Core;
-using NetQAToolkit.Simulation.Export;
-using NetQAToolkit.Simulation.Proxy;
-using NetQAToolkit.Simulation.Telemetry;
+using Haru.NetQA.Editor.Audit;
+using Haru.NetQA.Editor.Audit.Core;
+using Haru.NetQA.Editor.Export;
+using Haru.NetQA.Simulation.Components;
+using Haru.NetQA.Simulation.Core;
+using Haru.NetQA.Simulation.Export;
+using Haru.NetQA.Simulation.Proxy;
+using Haru.NetQA.Simulation.Telemetry;
 using UnityEditor;
 using UnityEditor.UIElements;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace NetQAToolkit.Editor.UI
+namespace Haru.NetQA.Editor.UI
 {
     /// <summary>
     /// Unified 6-tab Unity 6 UI Toolkit workbench combining Static Multiplayer Auditing,
@@ -23,7 +23,7 @@ namespace NetQAToolkit.Editor.UI
     /// </summary>
     public sealed class NetQAWorkbenchWindow : EditorWindow
     {
-        private const string WorkbenchMenuPath = "Tools/HaruChanZ64/Networking/NetQAToolkit/NetQA Workbench";
+        private const string WorkbenchMenuPath = "Tools/Haru/Networking/NetQA/NetQA Workbench";
 
         private int _activeTab;
         private Button[] _tabButtons;
@@ -90,7 +90,7 @@ namespace NetQAToolkit.Editor.UI
         private bool _lastRenderedChaosRunning;
 
         /// <summary>
-        /// Opens or focuses the unified NetQAToolkit Workbench window.
+        /// Opens or focuses the unified Haru.NetQA Workbench window.
         /// </summary>
         [MenuItem(WorkbenchMenuPath, false, 140)]
         public static void ShowWindow()
@@ -204,7 +204,7 @@ namespace NetQAToolkit.Editor.UI
             var left = new VisualElement();
             left.AddToClassList("nqa-header-left");
 
-            var title = new Label("NetQAToolkit — Multiplayer Audit & Network Simulation Workbench");
+            var title = new Label("Haru.NetQA — Multiplayer Audit & Network Simulation Workbench");
             title.AddToClassList("nqa-title");
             left.Add(title);
 
@@ -574,7 +574,7 @@ namespace NetQAToolkit.Editor.UI
 
             var suppressBtn = new Button(() =>
             {
-                string snippet = $"[NetQAToolkit.Attributes.NetAuditIgnore(\"{_selectedIssue.ruleId}\", \"Intentional: explain why\")]";
+                string snippet = $"[Haru.NetQA.Attributes.NetAuditIgnore(\"{_selectedIssue.ruleId}\", \"Intentional: explain why\")]";
                 EditorGUIUtility.systemCopyBuffer = snippet;
                 SetStatus($"Copied suppression attribute for {_selectedIssue.ruleId} to clipboard.");
             }) { text = "Copy [NetAuditIgnore]" };
@@ -1616,7 +1616,7 @@ namespace NetQAToolkit.Editor.UI
                 if (_protocol == ProxyProtocol.Udp)
                 {
                     _editorUdpProxy = new UdpImpairmentProxy(_editorTelemetry);
-                    _editorUdpProxy.OnError += msg => Debug.LogWarning($"[NetQAToolkit] {msg}");
+                    _editorUdpProxy.OnError += msg => Debug.LogWarning($"[Haru.NetQA] {msg}");
                     _editorUdpProxy.UpdateSettings(_simSettings);
                     _editorUdpProxy.Start(_listenPort, _targetHost, _targetPort);
                     SetStatus($"UDP proxy listening on 127.0.0.1:{_editorUdpProxy.BoundListenPort} -> {_targetHost}:{_targetPort}");
@@ -1624,7 +1624,7 @@ namespace NetQAToolkit.Editor.UI
                 else
                 {
                     _editorTcpProxy = new TcpImpairmentProxy(_editorTelemetry);
-                    _editorTcpProxy.OnError += msg => Debug.LogWarning($"[NetQAToolkit] {msg}");
+                    _editorTcpProxy.OnError += msg => Debug.LogWarning($"[Haru.NetQA] {msg}");
                     _editorTcpProxy.UpdateSettings(_simSettings);
                     _editorTcpProxy.Start(_listenPort, _targetHost, _targetPort);
                     SetStatus($"TCP proxy listening on 127.0.0.1:{_editorTcpProxy.BoundListenPort} -> {_targetHost}:{_targetPort}");
@@ -1633,7 +1633,7 @@ namespace NetQAToolkit.Editor.UI
             catch (Exception ex)
             {
                 SetStatus($"Failed to start proxy: {ex.Message}");
-                Debug.LogError($"[NetQAToolkit] Failed to start proxy: {ex.Message}");
+                Debug.LogError($"[Haru.NetQA] Failed to start proxy: {ex.Message}");
             }
         }
 
@@ -1781,7 +1781,7 @@ namespace NetQAToolkit.Editor.UI
 
         private static void AttachStyles(VisualElement target)
         {
-            const string pkgPath = "Packages/com.haruchanz64.netqa-toolkit/Editor/UI/NetQAWorkbenchStyles.uss";
+            const string pkgPath = "Packages/com.haruchanz64.netqa/Editor/UI/NetQAWorkbenchStyles.uss";
             var sheet = AssetDatabase.LoadAssetAtPath<StyleSheet>(pkgPath);
             if (sheet == null)
             {

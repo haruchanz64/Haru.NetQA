@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using NetQAToolkit.Attributes;
-using NetQAToolkit.Editor.Audit.Core;
+using Haru.NetQA.Attributes;
+using Haru.NetQA.Editor.Audit.Core;
 using UnityEngine;
 
-namespace NetQAToolkit.Editor.Audit.Rules
+namespace Haru.NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA002: Flags nested NetworkObject / NetworkIdentity components under another networked parent.

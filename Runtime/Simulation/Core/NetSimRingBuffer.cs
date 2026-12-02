@@ -1,7 +1,7 @@
 using System;
 using System.Collections.Generic;
 
-namespace NetQAToolkit.Simulation.Core
+namespace Haru.NetQA.Simulation.Core
 {
     /// <summary>
     /// Fixed-capacity thread-safe ring buffer for rolling telemetry history.

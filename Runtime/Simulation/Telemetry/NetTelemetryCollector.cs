@@ -1,8 +1,8 @@
 using System;
 using System.Collections.Generic;
-using NetQAToolkit.Simulation.Core;
+using Haru.NetQA.Simulation.Core;
 
-namespace NetQAToolkit.Simulation.Telemetry
+namespace Haru.NetQA.Simulation.Telemetry
 {
     /// <summary>
     /// Thread-safe network traffic and impairment telemetry aggregator with rolling sample history

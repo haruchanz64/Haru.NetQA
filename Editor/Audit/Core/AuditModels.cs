@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace NetQAToolkit.Editor.Audit.Core
+namespace Haru.NetQA.Editor.Audit.Core
 {
     /// <summary>
     /// Severity level assigned to an <see cref="AuditIssue"/>; used for sorting, filtering, readiness scoring, and build gating.
@@ -63,7 +63,7 @@ namespace NetQAToolkit.Editor.Audit.Core
         /// <summary>Fish-Networking (<c>FishNet.*</c>).</summary>
         FishNet = 3,
 
-        /// <summary>Custom networking component tagged with <see cref="NetQAToolkit.Attributes.NetAuditTrackedAttribute"/>.</summary>
+        /// <summary>Custom networking component tagged with <see cref="Haru.NetQA.Attributes.NetAuditTrackedAttribute"/>.</summary>
         Custom = 4
     }
 
@@ -156,7 +156,7 @@ namespace NetQAToolkit.Editor.Audit.Core
         /// <summary>Editor reference to the affected GameObject or asset used for Ping and Select actions.</summary>
         [NonSerialized] public UnityEngine.Object targetObject;
 
-        /// <summary>CLR type of the inspected component, used to check class-level <see cref="NetQAToolkit.Attributes.NetAuditIgnoreAttribute"/> suppressions.</summary>
+        /// <summary>CLR type of the inspected component, used to check class-level <see cref="Haru.NetQA.Attributes.NetAuditIgnoreAttribute"/> suppressions.</summary>
         [NonSerialized] public Type componentType;
 
         /// <summary>Button label displayed for the one-click quick fix when <see cref="quickFixAction"/> is provided.</summary>

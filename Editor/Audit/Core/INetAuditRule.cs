@@ -1,6 +1,6 @@
 using System.Collections.Generic;
 
-namespace NetQAToolkit.Editor.Audit.Core
+namespace Haru.NetQA.Editor.Audit.Core
 {
     /// <summary>
     /// Implement this interface in any Editor assembly to add custom multiplayer audit rules.
@@ -9,7 +9,7 @@ namespace NetQAToolkit.Editor.Audit.Core
     public interface INetAuditRule
     {
         /// <summary>
-        /// Gets the unique rule code used for sorting, filtering, and <see cref="NetQAToolkit.Attributes.NetAuditIgnoreAttribute"/> suppressions (for example <c>"NA001"</c>).
+        /// Gets the unique rule code used for sorting, filtering, and <see cref="Haru.NetQA.Attributes.NetAuditIgnoreAttribute"/> suppressions (for example <c>"NA001"</c>).
         /// </summary>
         string RuleId { get; }
 
