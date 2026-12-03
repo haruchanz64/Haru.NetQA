@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-namespace Haru.NetQA.Simulation.Core
+namespace NetQA.Simulation.Core
 {
     /// <summary>
     /// Defines a single timed stage within a <see cref="ChaosTimeline"/>, pairing a duration

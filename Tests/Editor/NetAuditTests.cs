@@ -1,15 +1,15 @@
 using System;
 using System.Linq;
-using Haru.NetQA.Attributes;
-using Haru.NetQA.Editor.Audit;
-using Haru.NetQA.Editor.Audit.Core;
-using Haru.NetQA.Editor.Audit.Rules;
+using NetQA.Attributes;
+using NetQA.Editor.Audit;
+using NetQA.Editor.Audit.Core;
+using NetQA.Editor.Audit.Rules;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Haru.NetQA.Tests
+namespace NetQA.Tests
 {
     public sealed class NetAuditTests
     {

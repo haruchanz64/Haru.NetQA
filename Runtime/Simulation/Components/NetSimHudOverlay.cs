@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Telemetry;
 using UnityEngine;
 
-namespace Haru.NetQA.Simulation.Components
+namespace NetQA.Simulation.Components
 {
     /// <summary>
     /// Zero-setup IMGUI runtime HUD overlay for QA playtesters and developers.
@@ -15,7 +15,7 @@ namespace Haru.NetQA.Simulation.Components
     public sealed class NetSimHudOverlay : MonoBehaviour
     {
         /// <summary>
-        /// Optional hook set by Haru.NetQA.InputSystem when the New Input System is installed.
+        /// Optional hook set by NetQA.InputSystem when the New Input System is installed.
         /// </summary>
         public static Func<bool> TogglePressedHook;
 

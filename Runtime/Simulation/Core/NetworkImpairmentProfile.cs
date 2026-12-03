@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Haru.NetQA.Simulation.Core
+namespace NetQA.Simulation.Core
 {
     /// <summary>
     /// Statistical distribution used when sampling per-packet jitter offsets.

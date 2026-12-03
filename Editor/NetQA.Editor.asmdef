@@ -1,9 +1,9 @@
 {
-  "name": "Haru.NetQA.Editor",
-  "rootNamespace": "Haru.NetQA.Editor",
+  "name": "NetQA.Editor",
+  "rootNamespace": "NetQA.Editor",
   "references": [
-    "Haru.NetQA.Attributes",
-    "Haru.NetQA.Runtime"
+    "NetQA.Attributes",
+    "NetQA.Runtime"
   ],
   "includePlatforms": [
     "Editor"

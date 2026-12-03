@@ -1,10 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
-using Haru.NetQA.Attributes;
-using Haru.NetQA.Editor.Audit.Core;
+using NetQA.Attributes;
+using NetQA.Editor.Audit.Core;
 
-namespace Haru.NetQA.Editor.Audit.Rules
+namespace NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA006: Audits NetworkVariable / SyncVar fields on NetworkBehaviours for excessive sync counts

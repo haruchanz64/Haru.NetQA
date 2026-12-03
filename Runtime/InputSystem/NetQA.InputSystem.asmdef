@@ -1,8 +1,8 @@
 {
-  "name": "Haru.NetQA.InputSystem",
-  "rootNamespace": "Haru.NetQA.InputSystemBridge",
+  "name": "NetQA.InputSystem",
+  "rootNamespace": "NetQA.InputSystemBridge",
   "references": [
-    "Haru.NetQA.Runtime",
+    "NetQA.Runtime",
     "Unity.InputSystem"
   ],
   "includePlatforms": [],

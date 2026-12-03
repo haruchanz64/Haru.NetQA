@@ -1,9 +1,9 @@
 using System;
 using System.Reflection;
-using Haru.NetQA.Attributes;
+using NetQA.Attributes;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Audit.Core
+namespace NetQA.Editor.Audit.Core
 {
     /// <summary>
     /// Immutable classification result pairing a detected <see cref="NetcodeFramework"/> with a <see cref="NetAuditRole"/>.
@@ -56,7 +56,7 @@ namespace Haru.NetQA.Editor.Audit.Core
                 return default;
             }
 
-            // Explicit custom attribute from Haru.NetQA.Attributes takes precedence
+            // Explicit custom attribute from NetQA.Attributes takes precedence
             var trackedAttr = type.GetCustomAttribute<NetAuditTrackedAttribute>(inherit: true);
             if (trackedAttr != null)
             {

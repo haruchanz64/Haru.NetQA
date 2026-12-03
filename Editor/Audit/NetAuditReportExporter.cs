@@ -1,9 +1,9 @@
 using System;
 using System.Text;
-using Haru.NetQA.Editor.Audit.Core;
+using NetQA.Editor.Audit.Core;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Audit
+namespace NetQA.Editor.Audit
 {
     /// <summary>
     /// Exports AuditReport instances as JSON or PR-ready Markdown tables.
@@ -27,7 +27,7 @@ namespace Haru.NetQA.Editor.Audit
             if (report == null) throw new ArgumentNullException(nameof(report));
 
             var sb = new StringBuilder(2048);
-            sb.AppendLine("# Haru.NetQA Static Multiplayer Audit Report");
+            sb.AppendLine("# NetQA Static Multiplayer Audit Report");
             sb.AppendLine();
             sb.AppendLine($"- **Generated (UTC):** `{report.generatedUtc}`");
             sb.AppendLine($"- **Scan Scope:** `{report.scopeName}`");

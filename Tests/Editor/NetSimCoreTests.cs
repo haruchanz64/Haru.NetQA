@@ -2,12 +2,12 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.IO.Compression;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Export;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Export;
+using NetQA.Simulation.Telemetry;
 using NUnit.Framework;
 
-namespace Haru.NetQA.Tests
+namespace NetQA.Tests
 {
     public sealed class NetSimCoreTests
     {

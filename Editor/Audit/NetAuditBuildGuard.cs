@@ -1,10 +1,10 @@
-using Haru.NetQA.Editor.Audit.Core;
+using NetQA.Editor.Audit.Core;
 using UnityEditor;
 using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Audit
+namespace NetQA.Editor.Audit
 {
     /// <summary>
     /// Optional pre-build guard (disabled by default) that audits the project before building
@@ -12,8 +12,8 @@ namespace Haru.NetQA.Editor.Audit
     /// </summary>
     public sealed class NetAuditBuildGuard : IPreprocessBuildWithReport
     {
-        private const string EnabledPrefKey = "Haru.NetQA.PreBuildAuditEnabled";
-        private const string FailOnErrorPrefKey = "Haru.NetQA.PreBuildFailOnError";
+        private const string EnabledPrefKey = "NetQA.PreBuildAuditEnabled";
+        private const string FailOnErrorPrefKey = "NetQA.PreBuildFailOnError";
 
         /// <inheritdoc/>
         public int callbackOrder => 10;
@@ -50,7 +50,7 @@ namespace Haru.NetQA.Editor.Audit
 
             if (audit.errorCount > 0)
             {
-                string summary = $"[Haru.NetQA] Pre-build audit found {audit.errorCount} error(s) and {audit.warningCount} warning(s) (Score: {audit.readinessScore}/100).";
+                string summary = $"[NetQA] Pre-build audit found {audit.errorCount} error(s) and {audit.warningCount} warning(s) (Score: {audit.readinessScore}/100).";
                 if (FailBuildOnErrors)
                 {
                     throw new BuildFailedException(summary);
@@ -60,7 +60,7 @@ namespace Haru.NetQA.Editor.Audit
             }
             else
             {
-                Debug.Log($"[Haru.NetQA] Pre-build audit passed (Score: {audit.readinessScore}/100, Warnings: {audit.warningCount}).");
+                Debug.Log($"[NetQA] Pre-build audit passed (Score: {audit.readinessScore}/100, Warnings: {audit.warningCount}).");
             }
         }
     }

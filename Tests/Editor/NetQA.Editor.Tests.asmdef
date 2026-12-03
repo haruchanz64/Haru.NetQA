@@ -1,12 +1,12 @@
 {
-  "name": "Haru.NetQA.Editor.Tests",
-  "rootNamespace": "Haru.NetQA.Tests",
+  "name": "NetQA.Editor.Tests",
+  "rootNamespace": "NetQA.Tests",
   "references": [
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner",
-    "Haru.NetQA.Attributes",
-    "Haru.NetQA.Runtime",
-    "Haru.NetQA.Editor"
+    "NetQA.Attributes",
+    "NetQA.Runtime",
+    "NetQA.Editor"
   ],
   "includePlatforms": [
     "Editor"

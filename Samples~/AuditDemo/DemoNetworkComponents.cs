@@ -1,9 +1,9 @@
 using System;
-using Haru.NetQA.Attributes;
+using NetQA.Attributes;
 using UnityEngine;
 using UnityEngine.Events;
 
-namespace Haru.NetQA.Samples
+namespace NetQA.Samples
 {
     /// <summary>
     /// Example mock RPC attribute used by the zero-dependency Audit Demo sample.
@@ -41,7 +41,7 @@ namespace Haru.NetQA.Samples
 
     /// <summary>
     /// Attach to a GameObject in a scene (with or without DemoNetworkIdentity) and run
-    /// Tools &gt; HaruChanZ64 &gt; Networking &gt; Haru.NetQA &gt; NetQA Workbench to see NA001, NA007, NA008, and NA009 in action.
+    /// Tools &gt; HaruChanZ64 &gt; Networking &gt; NetQA &gt; NetQA Workbench to see NA001, NA007, NA008, and NA009 in action.
     /// </summary>
     [NetAuditTracked(NetAuditRole.NetworkBehaviour)]
     public sealed class DemoPlayerNetworkBehaviour : MonoBehaviour

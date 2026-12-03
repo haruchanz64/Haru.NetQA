@@ -1,11 +1,11 @@
 using System;
 using System.Collections.Generic;
-using Haru.NetQA.Attributes;
+using NetQA.Attributes;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-namespace Haru.NetQA.Editor.Audit.Core
+namespace NetQA.Editor.Audit.Core
 {
     /// <summary>
     /// Snapshot metadata for a single scanned <see cref="UnityEngine.GameObject"/> and its classified networking components.

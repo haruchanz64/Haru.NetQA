@@ -1,8 +1,8 @@
 using System.Collections.Generic;
-using Haru.NetQA.Attributes;
-using Haru.NetQA.Editor.Audit.Core;
+using NetQA.Attributes;
+using NetQA.Editor.Audit.Core;
 
-namespace Haru.NetQA.Editor.Audit.Rules
+namespace NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA001: Detects NetworkBehaviour components that have no NetworkObject / NetworkIdentity

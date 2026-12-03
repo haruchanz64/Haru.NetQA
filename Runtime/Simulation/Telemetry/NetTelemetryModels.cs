@@ -1,8 +1,8 @@
 using System;
 using System.Collections.Generic;
-using Haru.NetQA.Simulation.Core;
+using NetQA.Simulation.Core;
 
-namespace Haru.NetQA.Simulation.Telemetry
+namespace NetQA.Simulation.Telemetry
 {
     /// <summary>
     /// Aggregated network telemetry metrics committed for a single sampling window.

@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Haru.NetQA.Attributes;
-using Haru.NetQA.Editor.Audit.Core;
+using NetQA.Attributes;
+using NetQA.Editor.Audit.Core;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Audit.Rules
+namespace NetQA.Editor.Audit.Rules
 {
     /// <summary>
     /// NA005: Inspects NetworkTransform serialized properties for unnecessary Scale syncing

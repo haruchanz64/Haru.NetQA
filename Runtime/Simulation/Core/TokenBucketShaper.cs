@@ -1,6 +1,6 @@
 using System;
 
-namespace Haru.NetQA.Simulation.Core
+namespace NetQA.Simulation.Core
 {
     /// <summary>
     /// Token-bucket bandwidth shaper supporting delay-based pacing or drop-on-overflow enforcement.

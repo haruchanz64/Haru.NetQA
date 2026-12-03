@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using Haru.NetQA.Editor.Audit.Core;
+using NetQA.Editor.Audit.Core;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Audit
+namespace NetQA.Editor.Audit
 {
     /// <summary>
     /// Optional Hierarchy Window badge overlay displaying NET / ERR / WARN / INFO pills
@@ -12,7 +12,7 @@ namespace Haru.NetQA.Editor.Audit
     [InitializeOnLoad]
     public static class NetAuditHierarchyOverlay
     {
-        private const string PrefKey = "Haru.NetQA.HierarchyBadgesEnabled";
+        private const string PrefKey = "NetQA.HierarchyBadgesEnabled";
         private const string ToggleBadgesMenuPath = "Tools/NetQA/Toggle Hierarchy Badges";
 
         private static readonly Dictionary<GameObject, AuditSeverity> IssueSeverityByObject = new Dictionary<GameObject, AuditSeverity>();

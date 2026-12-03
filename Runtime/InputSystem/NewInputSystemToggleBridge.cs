@@ -1,8 +1,8 @@
-using Haru.NetQA.Simulation.Components;
+using NetQA.Simulation.Components;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-namespace Haru.NetQA.InputSystemBridge
+namespace NetQA.InputSystemBridge
 {
     /// <summary>
     /// Automatically wires Unity's New Input System (F8) to NetSimHudOverlay when com.unity.inputsystem is installed.

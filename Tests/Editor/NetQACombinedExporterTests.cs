@@ -1,13 +1,13 @@
 using System;
 using System.IO;
 using System.IO.Compression;
-using Haru.NetQA.Editor.Audit.Core;
-using Haru.NetQA.Editor.Export;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Editor.Audit.Core;
+using NetQA.Editor.Export;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Telemetry;
 using NUnit.Framework;
 
-namespace Haru.NetQA.Tests
+namespace NetQA.Tests
 {
     public sealed class NetQACombinedExporterTests
     {
@@ -70,7 +70,7 @@ namespace Haru.NetQA.Tests
 
             // Verify Markdown contains both Static Audit and Live Simulation + Chaos sections
             string md = NetQACombinedExporter.ToMarkdown(combined);
-            Assert.That(md, Does.Contain("Haru.NetQA Combined Multiplayer QA Report"));
+            Assert.That(md, Does.Contain("NetQA Combined Multiplayer QA Report"));
             Assert.That(md, Does.Contain("## 1. Static Multiplayer Audit"));
             Assert.That(md, Does.Contain($"**{audit.readinessScore} / 100**"));
             Assert.That(md, Does.Contain("NA001"));

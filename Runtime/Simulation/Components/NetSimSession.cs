@@ -1,12 +1,12 @@
 using System;
 using System.IO;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Export;
-using Haru.NetQA.Simulation.Proxy;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Export;
+using NetQA.Simulation.Proxy;
+using NetQA.Simulation.Telemetry;
 using UnityEngine;
 
-namespace Haru.NetQA.Simulation.Components
+namespace NetQA.Simulation.Components
 {
     /// <summary>
     /// Transport protocol used by the localhost impairment proxy.
@@ -20,7 +20,7 @@ namespace Haru.NetQA.Simulation.Components
     }
 
     /// <summary>
-    /// Runtime manager for running a local Haru.NetQA impairment proxy, chaos timeline,
+    /// Runtime manager for running a local NetQA impairment proxy, chaos timeline,
     /// and live telemetry collector inside Unity Play Mode or standalone QA builds.
     /// </summary>
     [DisallowMultipleComponent]
@@ -212,14 +212,14 @@ namespace Haru.NetQA.Simulation.Components
             if (protocol == ProxyProtocol.Udp)
             {
                 _udpProxy = new UdpImpairmentProxy(Telemetry);
-                _udpProxy.OnError += msg => Debug.LogWarning($"[Haru.NetQA] {msg}");
+                _udpProxy.OnError += msg => Debug.LogWarning($"[NetQA] {msg}");
                 _udpProxy.UpdateSettings(settings);
                 _udpProxy.Start(listenPort, targetHost, targetPort);
             }
             else
             {
                 _tcpProxy = new TcpImpairmentProxy(Telemetry);
-                _tcpProxy.OnError += msg => Debug.LogWarning($"[Haru.NetQA] {msg}");
+                _tcpProxy.OnError += msg => Debug.LogWarning($"[NetQA] {msg}");
                 _tcpProxy.UpdateSettings(settings);
                 _tcpProxy.Start(listenPort, targetHost, targetPort);
             }
@@ -308,7 +308,7 @@ namespace Haru.NetQA.Simulation.Components
             if (logBudgetWarnings)
             {
                 Debug.LogWarning(
-                    $"[Haru.NetQA] Bandwidth budget exceeded ({bandwidthBudgetKBps:F1} KB/s): " +
+                    $"[NetQA] Bandwidth budget exceeded ({bandwidthBudgetKBps:F1} KB/s): " +
                     $"Out={sample.outboundKBps:F2} KB/s, In={sample.inboundKBps:F2} KB/s");
             }
         }

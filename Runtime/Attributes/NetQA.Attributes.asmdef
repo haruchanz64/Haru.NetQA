@@ -1,6 +1,6 @@
 {
-  "name": "Haru.NetQA.Attributes",
-  "rootNamespace": "Haru.NetQA.Attributes",
+  "name": "NetQA.Attributes",
+  "rootNamespace": "NetQA.Attributes",
   "references": [],
   "includePlatforms": [],
   "excludePlatforms": [],

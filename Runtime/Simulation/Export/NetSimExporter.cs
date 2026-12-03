@@ -3,13 +3,13 @@ using System.Globalization;
 using System.IO;
 using System.IO.Compression;
 using System.Text;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Telemetry;
 using UnityEngine;
 
-namespace Haru.NetQA.Simulation.Export
+namespace NetQA.Simulation.Export
 {
     /// <summary>
-    /// Exports Haru.NetQA telemetry sessions to JSON, CSV, Markdown summaries,
+    /// Exports NetQA telemetry sessions to JSON, CSV, Markdown summaries,
     /// or portable zero-dependency .zip bundles for QA bug tickets.
     /// </summary>
     public static class NetSimExporter
@@ -68,7 +68,7 @@ namespace Haru.NetQA.Simulation.Export
 
             var ic = CultureInfo.InvariantCulture;
             var sb = new StringBuilder(1024);
-            sb.AppendLine("# Haru.NetQA Live Simulation Report");
+            sb.AppendLine("# NetQA Live Simulation Report");
             sb.AppendLine();
             sb.AppendLine($"- **Exported (UTC):** `{summary.exportedUtc}`");
             sb.AppendLine($"- **Protocol / Route:** `{summary.protocol}` `127.0.0.1:{summary.listenPort}` -> `{summary.targetEndpoint}`");

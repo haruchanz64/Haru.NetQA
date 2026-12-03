@@ -1,9 +1,9 @@
 using System.Collections.Generic;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Telemetry;
 using UnityEngine;
 using UnityEngine.UIElements;
 
-namespace Haru.NetQA.Editor.UI
+namespace NetQA.Editor.UI
 {
     /// <summary>
     /// Pure UI Toolkit vector chart using Unity 6 <see cref="Painter2D"/> via <see cref="VisualElement.generateVisualContent"/>

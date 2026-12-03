@@ -1,6 +1,6 @@
 using System;
 
-namespace Haru.NetQA.Simulation.Core
+namespace NetQA.Simulation.Core
 {
     /// <summary>
     /// Immutable impairment outcome produced by <see cref="ImpairmentPipeline.Evaluate"/> for a single packet.

@@ -1,7 +1,7 @@
 {
   "name": "com.haruchanz64.netqa",
   "version": "1.0.0",
-  "displayName": "Haru NetQA",
+  "displayName": "NetQA",
   "description": "Unity multiplayer QA suite combining static scene/prefab auditing (NGO, Mirror, FishNet) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, and chaos timeline.",
   "unity": "6000.0",
   "license": "MIT",
@@ -25,12 +25,12 @@
   },
   "samples": [
     {
-      "displayName": "Haru NetQA",
+      "displayName": "NetQA",
       "description": "Unity multiplayer QA suite combining static scene/prefab auditing (NGO, Mirror, FishNet) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, and chaos timeline.",
       "path": "Samples~/AuditDemo"
     },
     {
-      "displayName": "Haru NetQA",
+      "displayName": "NetQA",
       "description": "Unity multiplayer QA suite combining static scene/prefab auditing (NGO, Mirror, FishNet) with a localhost UDP/TCP impairment proxy, Painter2D bandwidth inspector, and chaos timeline.",
       "path": "Samples~/UdpEchoDemo"
     }

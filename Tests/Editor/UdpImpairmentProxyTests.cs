@@ -3,12 +3,12 @@ using System.Net;
 using System.Net.Sockets;
 using System.Text;
 using System.Threading;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Proxy;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Proxy;
+using NetQA.Simulation.Telemetry;
 using NUnit.Framework;
 
-namespace Haru.NetQA.Tests
+namespace NetQA.Tests
 {
     public sealed class UdpImpairmentProxyTests
     {

@@ -4,10 +4,10 @@ using System.Diagnostics;
 using System.Net;
 using System.Net.Sockets;
 using System.Threading;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Telemetry;
 
-namespace Haru.NetQA.Simulation.Proxy
+namespace NetQA.Simulation.Proxy
 {
     /// <summary>
     /// Zero-dependency pure C# localhost TCP relay proxy for testing latency, jitter,

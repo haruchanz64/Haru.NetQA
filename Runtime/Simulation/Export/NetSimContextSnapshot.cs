@@ -1,12 +1,12 @@
 using System.Collections.Generic;
 using System.Globalization;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Telemetry;
 
-namespace Haru.NetQA.Simulation.Export
+namespace NetQA.Simulation.Export
 {
     /// <summary>
-    /// Generates a flat key-value diagnostics map suitable for attaching to Haru.Diagnostics
+    /// Generates a flat key-value diagnostics map suitable for attaching to Diagnostics
     /// or any custom crash/QA logger accepting <see cref="IDictionary{TKey,TValue}"/>.
     /// </summary>
     public static class NetSimContextSnapshot

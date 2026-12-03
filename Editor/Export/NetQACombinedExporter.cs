@@ -4,14 +4,14 @@ using System.Globalization;
 using System.IO;
 using System.IO.Compression;
 using System.Text;
-using Haru.NetQA.Editor.Audit;
-using Haru.NetQA.Editor.Audit.Core;
-using Haru.NetQA.Simulation.Core;
-using Haru.NetQA.Simulation.Export;
-using Haru.NetQA.Simulation.Telemetry;
+using NetQA.Editor.Audit;
+using NetQA.Editor.Audit.Core;
+using NetQA.Simulation.Core;
+using NetQA.Simulation.Export;
+using NetQA.Simulation.Telemetry;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Export
+namespace NetQA.Editor.Export
 {
     /// <summary>
     /// Serializable snapshot of a <see cref="ChaosTimeline"/>'s runtime state at export time.
@@ -164,7 +164,7 @@ namespace Haru.NetQA.Editor.Export
             var ic = CultureInfo.InvariantCulture;
             var sb = new StringBuilder(4096);
 
-            sb.AppendLine("# Haru.NetQA Combined Multiplayer QA Report");
+            sb.AppendLine("# NetQA Combined Multiplayer QA Report");
             sb.AppendLine();
             sb.AppendLine($"- **Exported (UTC):** `{combined.exportedUtc}`");
             sb.AppendLine($"- **Static Audit Included:** `{(combined.hasStaticAudit ? "Yes" : "No")}`");

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEditor;
 using UnityEngine;
 
-namespace Haru.NetQA.Editor.Audit.Core
+namespace NetQA.Editor.Audit.Core
 {
     /// <summary>
     /// Discovers all INetAuditRule implementations (built-in and user-defined), runs enabled rules
@@ -35,7 +35,7 @@ namespace Haru.NetQA.Editor.Audit.Core
                 }
                 catch (Exception ex)
                 {
-                    Debug.LogWarning($"[Haru.NetQA] Failed to instantiate rule {t.FullName}: {ex.Message}");
+                    Debug.LogWarning($"[NetQA] Failed to instantiate rule {t.FullName}: {ex.Message}");
                 }
             }
 
@@ -55,7 +55,7 @@ namespace Haru.NetQA.Editor.Audit.Core
 
         /// <summary>
         /// Executes enabled audit rules against a prebuilt <paramref name="context"/>, filters class-level
-        /// <see cref="Haru.NetQA.Attributes.NetAuditIgnoreAttribute"/> suppressions, sorts findings, and computes the readiness score.
+        /// <see cref="NetQA.Attributes.NetAuditIgnoreAttribute"/> suppressions, sorts findings, and computes the readiness score.
         /// </summary>
         public static AuditReport RunAudit(AuditContext context, IEnumerable<INetAuditRule> explicitRules = null)
         {
@@ -91,7 +91,7 @@ namespace Haru.NetQA.Editor.Audit.Core
                 }
                 catch (Exception ex)
                 {
-                    Debug.LogWarning($"[Haru.NetQA] Rule {rule.RuleId} threw an exception: {ex.Message}");
+                    Debug.LogWarning($"[NetQA] Rule {rule.RuleId} threw an exception: {ex.Message}");
                     continue;
                 }
 
